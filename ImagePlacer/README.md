@@ -1,6 +1,6 @@
 # Image Placer for Supernote
 
-Add pictures to your **regular notes** on a Supernote Manta or Nomad. Pick an image with Supernote's own file picker and it lands on the page already selected, so you can move or resize it straight away. Crop it, round its corners, or rotate it from the lasso's **More** menu.
+Add pictures to your **regular notes** on a Supernote Manta or Nomad. Pick an image with Supernote's own file picker and it lands on the page already selected, so you can move or resize it straight away. Crop it, round its corners, rotate it, or frame it with a line or washi tape, all from the lasso's **More** menu.
 
 <p>
   <img src="docs/screenshots/1-page.png" width="32%" alt="A note with a rounded photo and a circular photo placed among handwriting">
@@ -22,6 +22,15 @@ Add pictures to your **regular notes** on a Supernote Manta or Nomad. Pick an im
   - **Add images to a dedicated layer called "Images"** (off by default). When it's on, new pictures go on an Images layer below your writing, one per page, so they stay grouped. Supernote's lasso only selects things on the *current* layer, so to select, crop or rotate those pictures, first choose the **Images** layer in the Layers panel. When it's off, pictures go on the main layer and you can select them straight away. Real-time recognition notes have no layers, so pictures always go on the main layer there.
 - **Re-crop:** crop the same picture again later and the full original comes back, so you can widen the crop, reset it or change the corners. Rotating keeps this too. The plugin remembers originals for your 50 most recent crops.
 - **Rotate left / Rotate right** (lasso → More): turns the picture in place.
+- **Border** (lasso → More): frame one picture at a time, with a live preview. Pick a section in the menu on the left and its options appear on the right.
+  - **Line:** Solid, Dashed or Dotted (round dashes, evenly spaced all the way round); Thin, Medium or Thick; light grey, medium grey, dark grey or black.
+  - **Washi tape:** Slim or Wide; on the two top corners, all four corners, across the top, or as a full frame. 31 patterns in four groups:
+    - *Basics:* Plain, Stripes, Dots, Grid, Wavy, Checks, Crosses, Zigzag
+    - *Geometric:* Triangles, Scales, Diamonds, Honeycomb, Plaid, Houndstooth, Herringbone, Terrazzo, Confetti, Squiggles
+    - *Nature:* Leaves, Flowers, Sprigs, Clouds, Moons, Stars, Sparkles, Snowflakes
+    - *Fun:* Hearts, Arrows, Music, Coffee, Doodles
+  - The border sits around the photo, so the photo stays where it is. Crop and Rotate keep the border and redraw it to fit. To remove it, open Border and pick **None**.
+  - A picture without a border starts from the last border you applied, so framing several pictures the same way takes two taps each.
 - **Large photos are handled:** they're scaled down to the size they're shown at, so your notes stay quick.
 
 ## Requirements
@@ -34,17 +43,18 @@ Add pictures to your **regular notes** on a Supernote Manta or Nomad. Pick an im
 1. Download `ImagePlacer-<version>.snplg` from the [latest Image Placer release](https://github.com/82deg/supernote-plugins/releases).
 2. Connect your Supernote to your computer and copy the file into the **MyStyle** folder. On a Mac, use [OpenMTP](https://openmtp.ganeshrvel.com/) or Android File Transfer.
 3. On the Supernote, go to **Settings → Apps → Plugins → Add Plugin** and pick the file.
-4. Open a note. The **Insert Image** button is in the toolbar. Crop and Rotate are in the lasso's **More** menu when a picture is selected.
+4. Open a note. The **Insert Image** button is in the toolbar. Crop, Rotate and Border are in the lasso's **More** menu when a picture is selected.
 
 **Updating:** install the new file with **Add Plugin** in the same way. Don't use "reinstall" on the existing entry, because that reuses the old copy.
 
 ## Good to know
 
 - Supernote shows side handles on the selection frame of plugin pictures, which can stretch them. That's Supernote's own frame, and plugins can't change it. Use the corner handles to keep the proportions.
-- Rounded corners are part of the picture, so they grow or shrink when you resize it with the lasso. To redraw them at the new size, open Crop and tap Apply.
+- Rounded corners and borders are part of the picture, so they grow or shrink when you resize it with the lasso. To redraw them at the new size, open Crop or Border and tap Apply.
+- A border makes the picture's selection frame larger, because the frame includes the line or the tape. Where the tape hangs over the edge, the page shows through.
 - The page template (ruled lines, grids), and writing on other layers, show through pictures. That's how Supernote combines layers. Within one layer, a newer picture covers what's under it. For a clean picture, use a blank template on that page, or hide the **Background** layer in the Layers panel (not in real-time recognition notes, which have no layers).
-- Supernote's **Undo** doesn't cover Crop and Rotate (the button greys out after them). To go back, rotate the other way, or open Crop again and tap Reset or pick Corners: None. Crop always reopens the full original.
-- Crop, Rotate and Insert each take a few seconds. Most of that is Supernote saving the picture into the note. A progress bar shows while it works.
+- Supernote's **Undo** doesn't cover Crop, Rotate and Border (the button greys out after them). To go back, rotate the other way, open Crop again and tap Reset or pick Corners: None, or open Border and pick None. The plugin always works from the full original.
+- Crop, Rotate, Border and Insert each take a few seconds. Most of that is Supernote saving the picture into the note. A progress bar shows while it works.
 
 ## Permissions and privacy
 
@@ -53,7 +63,7 @@ Add pictures to your **regular notes** on a Supernote Manta or Nomad. Pick an im
 | `FILE:READ` | Show and read your images (Document, EXPORT, INBOX, MyStyle, Note, SCREENSHOT and the SD card). |
 | `FILE:WRITE` | Put the picture into the note you have open. |
 
-Image Placer works **fully offline**: it makes **no network requests**, collects nothing, and **never changes or deletes your files**. Crop and Rotate replace only the picture you selected, and only when you tap them. The plugin keeps the uncropped originals, temporary renders and its one setting in its own private folder, and cleans them up itself.
+Image Placer works **fully offline**: it makes **no network requests**, collects nothing, and **never changes or deletes your files**. Crop, Rotate and Border replace only the picture you selected, and only when you tap them. The plugin keeps the uncropped originals, temporary renders and its settings in its own private folder, and cleans them up itself.
 
 ## Feedback
 
@@ -73,5 +83,5 @@ Pinned on purpose: `react-native` 0.79.2 and `react` 19.0.0, because the Superno
 
 ## Credits & licence
 
-- Icons: [Lucide](https://lucide.dev) (ISC licence).
+- Icons and the motifs in the tape patterns: [Lucide](https://lucide.dev) (ISC licence).
 - Image Placer: [MIT](LICENSE) © 82deg.

@@ -1,10 +1,111 @@
-# Image Placer 1.0.0: launch kit
+# Image Placer: launch kits
 
-Texts ready to paste. The GitHub release (A) is published.
+Texts ready to paste. Newest release first.
+
+# Image Placer 1.1.0: borders
+
+## A. GitHub release
+
+**Tag:** `image-placer-v1.1.0`  **Title:** `Image Placer 1.1.0: borders`  **Attach:** `ImagePlacer-1.1.0.snplg` (build 36)
+
+```markdown
+Frame your pictures: a new **Border** button in the lasso menu adds a line border or washi tape.
+
+**Requires** Chauvet 3.30.45 or later.
+
+### What's new in 1.1.0
+- **Border** (lasso → More), with a live preview. Pick a section on the left, options on the right.
+- **Line borders:** Solid, Dashed or Dotted, with round dashes spaced evenly all the way round. Thin, Medium or Thick, in four greys.
+- **Washi tape:** Slim or Wide, on the top corners, all corners, across the top or as a full frame.
+- **31 tape patterns** in four groups: Basics, Geometric (houndstooth, herringbone, plaid…), Nature (leaves, clouds, snowflakes…) and Fun (hearts, music, coffee…).
+- Works with rounded and Circle corners: corner tape follows the curve.
+- The photo stays where it is; the border goes around it. Crop and Rotate keep the border and redraw it to fit.
+- New pictures without a border start from the last one you used, so framing a whole page of photos is quick.
+
+### Install or update
+1. Download `ImagePlacer-1.1.0.snplg` below.
+2. Copy it into the **MyStyle** folder on your Supernote (on a Mac: OpenMTP).
+3. Settings → Apps → Plugins → **Add Plugin** → pick the file. (Don't use "reinstall" on the old entry; it reuses the old copy.)
+
+### Privacy
+Unchanged: file read/write only, fully offline, no network requests, and it never changes or deletes your files.
+
+Full list of changes: [CHANGELOG](https://github.com/82deg/supernote-plugins/blob/main/ImagePlacer/CHANGELOG.md)
+Feedback: https://github.com/82deg/supernote-plugins/issues/new/choose
+```
 
 ---
 
-## A. GitHub release
+## B. Reddit update: r/Supernote_dev
+
+**Title:** `[Plugin] Image Placer 1.1: borders and washi tape for your pictures`
+
+```markdown
+Image Placer 1.1 is out. A friend who decorates their journals asked for frames, so pictures can now get a **border**.
+
+**New: Border** (lasso → More)
+- **Lines:** solid, dashed or dotted (round dashes, evenly spaced through the corners), three widths, four greys.
+- **Washi tape:** slim or wide, on the top corners, all corners, across the top, or as a full frame.
+- **31 tape patterns** in four groups: Basics, Geometric, Nature and Fun. Houndstooth, herringbone, leaves, snowflakes, music notes, coffee cups and more.
+- Live preview. The photo doesn't move; the border goes around it.
+- Crop and Rotate keep the border, and it remembers the last border you used.
+
+Everything from 1.0 is still there: insert from Supernote's own picker, crop with presets, rounded corners, rotate, optional Images layer.
+
+**Update:** download the `.snplg`, copy it to **MyStyle**, then Settings → Apps → Plugins → Add Plugin.
+Release: https://github.com/82deg/supernote-plugins/releases/tag/image-placer-v1.1.0
+
+**Permissions:** unchanged. File read/write only, fully offline, open source (MIT).
+
+**Tested on:** Nomad, Chauvet 3.30.45.
+
+**Known:** Undo doesn't cover Border (same as Crop and Rotate): open Border and pick None to remove it. A bordered picture's selection frame includes the tape.
+
+Ideas for more patterns are welcome, here or on GitHub: https://github.com/82deg/supernote-plugins/issues
+```
+
+Attach screenshots: the Border screen, and a page with a taped photo and a dashed frame.
+
+---
+
+## C. Message to the plugin-list maintainer (u/theBlackOddity)
+
+```text
+Hi! Image Placer has a new version, could you update the entry?
+
+- Plugin: Image Placer — add pictures to notes; crop, round corners, rotate, and (new in 1.1) add line borders or washi tape
+- Download: https://github.com/82deg/supernote-plugins/releases/tag/image-placer-v1.1.0
+- Version: 1.1.0
+- Permissions-compatible: yes (FILE:READ + FILE:WRITE only, no network)
+
+Thanks!
+```
+
+---
+
+## D. Optional: r/Supernote (users)
+
+**Title:** `Washi tape and borders for pictures in your notes (Image Placer 1.1)`
+
+```markdown
+For anyone who journals on their Supernote: my free plugin **Image Placer** can now frame pictures with a line border or washi tape (31 patterns: stripes, houndstooth, leaves, hearts, coffee cups…).
+
+Insert a picture from Supernote's own file picker, then select it with the lasso → More → **Border**. Fully offline, open source.
+
+Download and install steps: https://github.com/82deg/supernote-plugins/releases/tag/image-placer-v1.1.0
+```
+
+Attach the taped-photo screenshot.
+
+---
+
+# Image Placer 1.0.0 (published)
+
+The 1.0.0 texts, kept for reference.
+
+---
+
+### A. GitHub release
 
 **Tag:** `image-placer-v1.0.0`  **Title:** `Image Placer 1.0.0`  **Attach:** `ImagePlacer-1.0.0.snplg`
 
@@ -37,7 +138,7 @@ Feedback: https://github.com/82deg/supernote-plugins/issues/new/choose
 
 ---
 
-## B. Reddit post: r/Supernote_dev
+### B. Reddit post: r/Supernote_dev
 
 **Title:** `[Plugin] Image Placer: add, crop & rotate pictures in your notes`
 
@@ -70,7 +171,7 @@ Attach screenshots from `docs/screenshots/`: 1-page, 3-crop, 4-circle (and 2-pic
 
 ---
 
-## C. Message to the plugin-list maintainer (u/theBlackOddity)
+### C. Message to the plugin-list maintainer (u/theBlackOddity)
 
 ```text
 Hi! Could you add Image Placer to the List of ALL Available Plugins?
@@ -87,6 +188,6 @@ Thanks for keeping the list!
 
 ---
 
-## D. Optional: r/Supernote (users)
+### D. Optional: r/Supernote (users)
 
 Same as B but shorter: what it does, a screenshot, the install steps, and a link to the dev post.
