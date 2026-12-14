@@ -64,7 +64,7 @@ Release: https://github.com/82deg/supernote-plugins/releases/tag/image-placer-v1
 Ideas for more patterns are welcome, here or on GitHub: https://github.com/82deg/supernote-plugins/issues
 ```
 
-Attach screenshots: the Border screen, and a page with a taped photo and a dashed frame.
+Attach screenshots from `docs/screenshots/`: 6-tape-page, 7-border-patterns, 8-border-place.
 
 ---
 
@@ -95,7 +95,7 @@ Insert a picture from Supernote's own file picker, then select it with the lasso
 Download and install steps: https://github.com/82deg/supernote-plugins/releases/tag/image-placer-v1.1.0
 ```
 
-Attach the taped-photo screenshot.
+Attach `docs/screenshots/6-tape-page.png`.
 
 ---
 

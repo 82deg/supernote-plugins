@@ -11,6 +11,11 @@ Add pictures to your **regular notes** on a Supernote Manta or Nomad. Pick an im
   <img src="docs/screenshots/2-picker.png" width="32%" alt="Supernote's own file picker, including the SD card">
   <img src="docs/screenshots/5-settings.png" width="32%" alt="Image Placer settings: corners for new pictures and the Images layer option">
 </p>
+<p>
+  <img src="docs/screenshots/6-tape-page.png" width="32%" alt="A journal page with a photo held on by a strip of wavy washi tape">
+  <img src="docs/screenshots/7-border-patterns.png" width="32%" alt="Border screen: side menu with Type, Pattern, Width and Place, and the Basics tape patterns">
+  <img src="docs/screenshots/8-border-place.png" width="32%" alt="Border screen: tape placements Top corners, All corners, Top and Frame">
+</p>
 
 ## What it does
 
